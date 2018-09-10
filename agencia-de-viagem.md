@@ -7,6 +7,6 @@ No serviço de clientes deve ser implementado um serviço que mantém um cadastr
 Nos demais serviços deve ser possível realizar uma reserva para um cliente. Os serviços devem possuir no mínimo duas entidades e não deve persistir uma entidade cliente. Deve ser possível, em todos os serviços, realizar as operações de CRUD das entidades.
 
 ## Serviços
-*Hotel: Laerton; *
-*Passagem: Edilva; *
-*Cliente: José. *
+* **Hotel**: Laerton;*
+* **Passagem**: Edilva;*
+* **Cliente**: José.*
